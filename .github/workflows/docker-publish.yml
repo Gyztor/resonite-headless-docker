@@ -37,4 +37,4 @@ jobs:
           file: ./Dockerfile
           push: true
           tags: |
-            ghcr.io/gyztor/headless-docker:${{ github.ref_name}}
+            ghcr.io/gyztor/resonite-headless-docker:${{ github.ref_name}}
